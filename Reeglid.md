@@ -1,4 +1,4 @@
-##Nõuded
+# Nõuded
 - Kasutage Markdowni või Ascdoc formati
 - Failide nimed peaksid olema loetavad ja ilma tühekuteta
 
